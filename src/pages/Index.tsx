@@ -1,6 +1,7 @@
 import FloatingShape from "@/components/FloatingShape";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/Marie_Elizabeth.png";
+import NonDiscriminationPolicy from "@/components/NonDiscriminationPolicy";
 import { Star, Heart, PhoneCall, Clock, Calendar, Users, BookOpen, Shield, Sparkles } from "lucide-react";
 
 const Index = () => {
@@ -188,6 +189,10 @@ const Index = () => {
             Get Started
           </Button>
         </section>
+
+        <NonDiscriminationPolicy />
+
+        {/* Footer */}
 
         {/* Footer */}
         <footer className="text-center pb-8">
